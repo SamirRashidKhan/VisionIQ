@@ -2,6 +2,8 @@
 
 This project combines the existing 12-page VisionIQ frontend, a student-selection landing page, the supplied transparent logo, the supplied 140-row learning dataset, and a local Express API.
 
+VisionIQ is an AI-powered learning platform that transforms documents and lecture recordings into smart summaries, detailed notes, flashcards, practice questions, and personalized revision materials using AI.
+
 ## Project structure
 
 - `frontend/` — landing page, dashboard, and 11 additional HTML modules; shared logo and API adapter in `assets/`.
