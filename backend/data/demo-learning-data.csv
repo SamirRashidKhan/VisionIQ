@@ -1,0 +1,207 @@
+﻿profile_id,profile_name,folder,subject,subject_type,chapter_order,chapter,topic_order,topic,learning_status,progress_percent,priority,is_demo_data,notes,explanation,learning_flow,diagram_mermaid,flashcard_1_front,flashcard_1_back,flashcard_2_front,flashcard_2_back,completion_note,last_studied
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,1,OS Fundamentals,1,Operating system functions,completed,100,medium,True,,"A system software layer that manages hardware and provides services to programs. It allocates CPU, memory, storage and devices; controls files and processes; and enforces protection.",User starts program → OS loads program → allocates memory/resources → schedules CPU → handles I/O requests → releases resources on exit.,"flowchart TD
+A[User runs program] --> B[OS loads program]
+B --> C[Allocate memory and resources]
+C --> D[Schedule CPU]
+D --> E[Manage I/O and files]
+E --> F[Program exits; release resources]",What is the main role of an operating system?,Manage hardware resources and provide services to programs.,Name four resources managed by an OS.,"CPU, memory, storage and I/O devices.",Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,1,OS Fundamentals,2,Types of operating systems,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,1,OS Fundamentals,3,System calls,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,1,OS Fundamentals,4,OS structure,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,2,Process Management,1,Process states and PCB,completed,100,medium,True,,"A process is a program in execution. Its state changes as it is admitted, scheduled, waits for I/O, becomes ready again and finishes. The Process Control Block stores information needed to manage and resume it.",New → Ready → Running → (Waiting for I/O → Ready) → Terminated. A time slice expiry can move Running → Ready.,"flowchart TD
+N[New] --> R[Ready]
+R --> X[Running]
+X --> T[Terminated]
+X --> W[Waiting / I-O]
+W --> R
+X --> R",What does PCB stand for?,Process Control Block.,What information does a PCB store?,"Process state, process ID, registers, program counter and scheduling data.",Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,2,Process Management,2,Process scheduling,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,2,Process Management,3,CPU scheduling algorithms,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,2,Process Management,4,Inter-process communication,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,3,Process Synchronization,1,Critical section problem,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,3,Process Synchronization,2,Mutex and semaphores,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,3,Process Synchronization,3,Classical synchronization problems,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,3,Process Synchronization,4,Deadlocks,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,4,Memory Management,1,Contiguous memory allocation,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,4,Memory Management,2,Paging,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,4,Memory Management,3,Segmentation,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,4,Memory Management,4,Virtual memory and page replacement,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,5,File and I/O Management,1,File systems and directories,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,5,File and I/O Management,2,File allocation methods,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,5,File and I/O Management,3,Disk scheduling,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Operating System,college_sem4,5,File and I/O Management,4,I/O management,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,1,Algorithm Foundations,1,Algorithm analysis,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,1,Algorithm Foundations,2,Time and space complexity,completed,100,medium,True,,Time complexity describes how an algorithm's running work grows with input size. Space complexity describes how its memory use grows. Big-O commonly expresses an upper growth bound.,Identify input size n → count dominant operations → ignore constants/lower-order terms → express growth using asymptotic notation.,"flowchart TD
+A[Choose input size n] --> B[Count dominant operations]
+B --> C[Count extra memory use]
+C --> D[Drop constants and lower terms]
+D --> E[State time and space complexity]",What does time complexity measure?,How an algorithm's work grows as input size increases.,What is the Big-O of binary search on a sorted array?,O(log n).,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,1,Algorithm Foundations,3,Asymptotic notations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,1,Algorithm Foundations,4,Recurrence relations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,2,Divide and Conquer,1,Binary search,completed,100,medium,True,,Binary search finds a target in sorted data by repeatedly checking the middle element and discarding the half that cannot contain the target.,"Set low and high → inspect middle → if equal, return → if target is smaller, move high → otherwise move low → repeat until found or range is empty.","flowchart TD
+A[Sorted array; set low, high] --> B[Compute middle]
+B --> C{Middle equals target?}
+C -- Yes --> D[Return position]
+C -- No --> E{Target smaller?}
+E -- Yes --> F[high = mid - 1]
+E -- No --> G[low = mid + 1]
+F --> H{Range empty?}
+G --> H
+H -- No --> B
+H -- Yes --> I[Not found]",What prerequisite does binary search require?,The data must be sorted.,What is binary search's time complexity?,O(log n).,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,2,Divide and Conquer,2,Merge sort,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,2,Divide and Conquer,3,Quick sort,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,2,Divide and Conquer,4,Strassen matrix multiplication,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,3,Greedy Algorithms,1,Greedy method,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,3,Greedy Algorithms,2,Activity selection,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,3,Greedy Algorithms,3,Fractional knapsack,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,3,Greedy Algorithms,4,Minimum spanning trees,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,4,Dynamic Programming,1,Dynamic programming principles,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,4,Dynamic Programming,2,0/1 knapsack,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,4,Dynamic Programming,3,Longest common subsequence,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,4,Dynamic Programming,4,Matrix chain multiplication,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,5,Graph and Advanced Algorithms,1,Breadth-first search,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,5,Graph and Advanced Algorithms,2,Depth-first search,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,5,Graph and Advanced Algorithms,3,Dijkstra shortest path,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Algorithms,college_sem4,5,Graph and Advanced Algorithms,4,Backtracking and branch-and-bound,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,1,Logic and Proofs,1,Propositions and logical connectives,completed,100,medium,True,,"A proposition is a declarative statement that has exactly one truth value: true or false. Connectives combine propositions: NOT, AND, OR, implication and biconditional.",Identify simple statements → assign symbols → combine with connectives → evaluate truth value.,"flowchart TD
+A[Declarative statement] --> B{Has a definite truth value?}
+B -- Yes --> C[Proposition]
+B -- No --> D[Not a proposition]
+C --> E[Combine using logical connectives]",What is a proposition?,A declarative statement that is either true or false.,What does p AND q mean?,Both p and q must be true.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,1,Logic and Proofs,2,Truth tables,completed,100,medium,True,,A truth table lists every possible truth-value combination of input propositions and shows the result of a logical expression for each combination.,Count variables n → create 2^n rows → list all truth combinations → evaluate inner expressions → evaluate final expression.,"flowchart TD
+A[Count variables n] --> B[Create 2^n rows]
+B --> C[List T/F combinations]
+C --> D[Evaluate subexpressions]
+D --> E[Evaluate final expression]",How many rows are needed for n propositions?,2^n rows.,When is p OR q false?,Only when both p and q are false.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,1,Logic and Proofs,3,Predicate logic and quantifiers,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,1,Logic and Proofs,4,Rules of inference,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,2,Set Theory and Relations,1,Set operations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,2,Set Theory and Relations,2,Cartesian products,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,2,Set Theory and Relations,3,Relations and their properties,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,2,Set Theory and Relations,4,Equivalence relations and partial orders,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,3,Functions and Counting,1,Types of functions,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,3,Functions and Counting,2,Pigeonhole principle,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,3,Functions and Counting,3,Permutations and combinations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,3,Functions and Counting,4,Inclusion-exclusion principle,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,4,Graph Theory,1,Graph terminology and representations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,4,Graph Theory,2,"Paths, cycles and connectivity",not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,4,Graph Theory,3,Trees and spanning trees,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,4,Graph Theory,4,Planar graphs and graph colouring,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,5,Algebraic Structures,1,Binary operations,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,5,Algebraic Structures,2,Groups and subgroups,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,5,Algebraic Structures,3,Rings and fields,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Discrete Mathematics,college_sem4,5,Algebraic Structures,4,Boolean algebra,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,1,Network Fundamentals,1,Network types and topologies,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,1,Network Fundamentals,2,OSI reference model,completed,100,medium,True,,The OSI model is a seven-layer reference framework for understanding network communication. Each layer has a defined responsibility and serves the layer above it.,Sender: Application → Presentation → Session → Transport → Network → Data Link → Physical. Receiver processes the layers in reverse.,"flowchart TD
+A[7 Application] --> B[6 Presentation]
+B --> C[5 Session]
+C --> D[4 Transport]
+D --> E[3 Network]
+E --> F[2 Data Link]
+F --> G[1 Physical]",How many layers are in the OSI model?,Seven layers.,Which OSI layer handles routing?,"The Network layer, Layer 3.",Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,1,Network Fundamentals,3,TCP/IP model,completed,100,medium,True,,"The TCP/IP model describes the practical protocol architecture used by the Internet. A common four-layer version groups network access, internet, transport and application functions.",Application data → Transport segment/datagram → Internet packet → Network-access frame → bits on medium; receiver reverses the process.,"flowchart TD
+A[Application] --> B[Transport]
+B --> C[Internet]
+C --> D[Network Access]",Name the four common TCP/IP layers.,"Application, Transport, Internet and Network Access.",Which TCP/IP layer provides end-to-end transport?,The Transport layer.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,1,Network Fundamentals,4,Transmission media,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,2,Physical and Data Link Layers,1,Signals and encoding,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,2,Physical and Data Link Layers,2,Error detection and correction,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,2,Physical and Data Link Layers,3,Framing and flow control,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,2,Physical and Data Link Layers,4,MAC protocols and Ethernet,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,3,Network Layer,1,IPv4 addressing and subnetting,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,3,Network Layer,2,IPv6 basics,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,3,Network Layer,3,Routing algorithms,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,3,Network Layer,4,"ARP, ICMP and DHCP",not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,4,Transport Layer,1,UDP and TCP,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,4,Transport Layer,2,TCP connection management,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,4,Transport Layer,3,Flow and congestion control,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,4,Transport Layer,4,Ports and sockets,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,5,Application and Network Security,1,DNS and HTTP/HTTPS,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,5,Application and Network Security,2,Email and file transfer protocols,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,5,Application and Network Security,3,Network security fundamentals,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,College - Semester 4,Computer Network,college_sem4,5,Application and Network Security,4,Firewalls and common attacks,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,1,Java Basics,1,"JDK, JRE and JVM",completed,100,medium,True,,The JVM executes Java bytecode. The JRE provides the JVM and runtime libraries needed to run Java applications. The JDK includes development tools such as the compiler as well as runtime components.,Write .java source → JDK compiler (javac) creates bytecode → JVM executes bytecode using runtime libraries.,"flowchart TD
+A[Java source .java] --> B[JDK compiler javac]
+B --> C[Bytecode .class]
+C --> D[JVM]
+D --> E[Program runs]",What executes Java bytecode?,The Java Virtual Machine (JVM).,Which component includes development tools such as javac?,The JDK.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Java,individual,1,Java Basics,2,Variables and data types,completed,100,medium,True,,"A variable is a named storage location. Java is statically typed: each variable has a declared type. Primitive types include int, double, boolean and char; reference types include objects and arrays.",Choose a suitable type → declare variable → optionally assign a value → read or update it within its scope.,"flowchart TD
+A[Choose data] --> B[Select type]
+B --> C[Declare variable]
+C --> D[Assign value]
+D --> E[Use or update variable]",Name four Java primitive types.,"int, double, boolean and char.",What does static typing mean in Java?,A variable's type is declared and checked by the compiler.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Java,individual,1,Java Basics,3,Operators and control flow,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,1,Java Basics,4,Input and output,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,2,Object-Oriented Programming,1,Classes and objects,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,Individual Learning,Java,individual,2,Object-Oriented Programming,2,Constructors and this keyword,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,2,Object-Oriented Programming,3,Inheritance,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,2,Object-Oriented Programming,4,Polymorphism and abstraction,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,3,Core Java,1,Strings and arrays,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,3,Core Java,2,Packages and access modifiers,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,3,Core Java,3,Exception handling,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,3,Core Java,4,Collections framework,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,4,Advanced Java Basics,1,Generics,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,4,Advanced Java Basics,2,File handling,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,4,Advanced Java Basics,3,Multithreading,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,4,Advanced Java Basics,4,Lambda expressions and streams,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,5,Practical Development,1,Build a console application,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,5,Practical Development,2,Debugging in an IDE,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,5,Practical Development,3,Unit testing basics,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Java,individual,5,Practical Development,4,Build and run a Java project,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,1,Git Foundations,1,What is version control,completed,100,medium,True,,"Version control records changes to files over time. It helps developers inspect history, compare versions, create branches and collaborate while preserving earlier work.",Edit files → record a snapshot as a commit → inspect history or create a branch → merge approved changes.,"flowchart TD
+A[Edit project files] --> B[Stage changes]
+B --> C[Commit snapshot]
+C --> D[History is recorded]
+D --> E[Branch, compare or merge]",What problem does version control solve?,It tracks file changes and supports collaboration and recovery.,What is a Git commit?,A recorded snapshot of staged changes.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Git,individual,1,Git Foundations,2,Git installation and configuration,completed,100,medium,True,,Git configuration sets identity and preferences used by Git commands. Common first-time settings include user.name and user.email.,Install Git → open terminal → set user.name → set user.email → verify with git config --list.,"flowchart TD
+A[Install Git] --> B[Open terminal]
+B --> C[Set user.name]
+C --> D[Set user.email]
+D --> E[Verify configuration]",Which command sets your Git display name?,"git config --global user.name ""Your Name""",How can you inspect Git configuration?,git config --list,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Git,individual,1,Git Foundations,3,Repositories and working tree,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,1,Git Foundations,4,Git status and log,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,2,Everyday Workflow,1,git add and staging,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,2,Everyday Workflow,2,git commit,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,2,Everyday Workflow,3,git diff,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,2,Everyday Workflow,4,Undoing changes safely,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,3,Branches and Merging,1,Creating and switching branches,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,3,Branches and Merging,2,Merge strategies,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,3,Branches and Merging,3,Resolving merge conflicts,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,3,Branches and Merging,4,Rebasing basics,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,4,Remote Collaboration,1,GitHub remote repositories,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,4,Remote Collaboration,2,Push and pull,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,4,Remote Collaboration,3,Clone and fetch,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,4,Remote Collaboration,4,Pull requests and code review,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,5,Good Practices,1,Writing useful commit messages,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,5,Good Practices,2,.gitignore,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,5,Good Practices,3,Tags and releases,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Git,individual,5,Good Practices,4,Basic branching workflow,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,1,AI Foundations,1,What is artificial intelligence,completed,100,medium,True,,"Artificial intelligence is the field of building systems that perform tasks associated with intelligent behaviour, such as perception, language understanding, prediction and decision support.",Define a task → provide data or knowledge → choose an approach/model → produce an output → evaluate and improve.,"flowchart TD
+A[Define task] --> B[Provide data or knowledge]
+B --> C[Model or reasoning method]
+C --> D[Prediction or decision]
+D --> E[Evaluate result]",What is AI?,The study of systems that perform tasks associated with intelligent behaviour.,Give two examples of AI applications.,Speech recognition and recommendation systems.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,1,AI Foundations,2,History and applications of AI,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,1,AI Foundations,3,Intelligent agents,completed,100,medium,True,,An intelligent agent perceives its environment through sensors and acts through actuators. A rational agent selects actions that aim to maximize its performance measure given its percepts and knowledge.,Environment produces percepts → sensors receive them → agent selects an action → actuators affect environment → repeat.,"flowchart TD
+A[Environment] --> B[Sensors / percepts]
+B --> C[Agent decision]
+C --> D[Actuators / action]
+D --> A",What are the two main interfaces of an agent?,Sensors perceive; actuators act on the environment.,What guides a rational agent's action choice?,The performance measure and available percepts/knowledge.,Demo learning activity completed; review with recall cards.,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,1,AI Foundations,4,Problem formulation and search,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,2,Search and Reasoning,1,Breadth-first and depth-first search,in_progress,45,medium,True,,,,,,,,,Demo topic currently being studied.,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,2,Search and Reasoning,2,Heuristic search,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,2,Search and Reasoning,3,A-star algorithm,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,2,Search and Reasoning,4,Knowledge representation,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,3,Machine Learning Basics,1,Supervised and unsupervised learning,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,3,Machine Learning Basics,2,Training and testing data,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,3,Machine Learning Basics,3,Classification and regression,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,3,Machine Learning Basics,4,Overfitting and model evaluation,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,4,Neural Networks,1,Perceptrons,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,4,Neural Networks,2,Neural network layers,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,4,Neural Networks,3,Activation functions,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,4,Neural Networks,4,Training intuition and backpropagation,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,5,Generative AI,1,Large language model concepts,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,5,Generative AI,2,Prompt engineering basics,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,5,Generative AI,3,Embeddings and semantic search,not_started,0,medium,True,,,,,,,,,,
+profile_001,Your Student Profile,Individual Learning,Artificial Intelligence,individual,5,Generative AI,4,Responsible AI and limitations,not_started,0,medium,True,,,,,,,,,,

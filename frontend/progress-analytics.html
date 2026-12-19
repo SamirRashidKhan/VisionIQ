@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vision IQ — Progress &amp; Analytics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-teal': '#219E9A',
+        'on-primary-teal': '#081D2C',
+        'deep-teal': '#167F7C',
+        'on-deep-teal': '#FFFFFF',
+        'accent-yellow': '#F6D96B',
+        'on-accent-yellow': '#172B3A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#167F7C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4F8F7',
+        'light-on-primary-container': '#172B3A',
+        'light-background': '#F1FAFA',
+        'light-on-background': '#172B3A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#172B3A',
+        'light-surface-subtle': '#E4F8F7',
+        'light-on-surface-subtle': '#172B3A',
+        'light-sidebar': '#167F7C',
+        'light-on-sidebar': '#FFFFFF',
+        'light-muted': '#556160',
+        'light-secondary-text': '#5D6B7D',
+        'light-border': '#DDEBEA',
+        'dark-primary': '#36B7AE',
+        'dark-on-primary': '#081D2C',
+        'dark-primary-container': '#142B32',
+        'dark-on-primary-container': '#69D5CD',
+        'dark-background': '#101C24',
+        'dark-on-background': '#F1F7F8',
+        'dark-surface': '#1C3039',
+        'dark-on-surface': '#F1F7F8',
+        'dark-surface-subtle': '#142B32',
+        'dark-on-surface-subtle': '#F1F7F8',
+        'dark-sidebar': '#142B32',
+        'dark-on-sidebar': '#F1F7F8',
+        'dark-accent-aqua': '#69D5CD',
+        'dark-on-accent-aqua': '#081D2C',
+        'dark-muted': '#A4B6BC',
+        'dark-secondary-text': '#A4B6BC',
+        'dark-border': '#30454D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+<script>
+    try { if (localStorage.getItem('visioniq-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+
+<style id="visioniq-global-effects">
+:root {
+  --viq-glow: rgba(33,158,154,.42);
+  --viq-glow-strong: rgba(54,183,174,.68);
+}
+html { scroll-behavior:smooth; }
+body { position:relative; isolation:isolate; overflow-x:hidden; }
+.ambient-orbs {
+  position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden;
+  opacity:.56; contain:strict;
+}
+.ambient-orbs .orb {
+  position:absolute; display:block; border-radius:999px; filter:blur(1px);
+  mix-blend-mode:multiply; opacity:.24; animation:viq-float 18s ease-in-out infinite;
+}
+.dark .ambient-orbs .orb { mix-blend-mode:screen; opacity:.18; }
+.ambient-orbs .orb-a { width:210px;height:210px;left:17%;top:12%;background:radial-gradient(circle at 35% 35%,#8be4dc,transparent 70%);animation-duration:22s; }
+.ambient-orbs .orb-b { width:270px;height:270px;right:4%;top:38%;background:radial-gradient(circle at 40% 40%,#f6d96b,transparent 70%);animation-duration:26s;animation-delay:-8s; }
+.ambient-orbs .orb-c { width:190px;height:190px;left:42%;bottom:-3%;background:radial-gradient(circle at 40% 40%,#8edbd4,transparent 70%);animation-duration:20s;animation-delay:-4s; }
+.ambient-orbs .orb-d { width:110px;height:110px;right:24%;top:8%;background:radial-gradient(circle at 40% 40%,#b8a8ff,transparent 70%);animation-duration:16s;animation-delay:-10s; }
+@keyframes viq-float {
+  0%,100% { transform:translate3d(0,0,0) scale(1); }
+  25% { transform:translate3d(22px,-25px,0) scale(1.06); }
+  50% { transform:translate3d(-12px,18px,0) scale(.94); }
+  75% { transform:translate3d(18px,28px,0) scale(1.03); }
+}
+/* Neon glow on hover */
+button, a, [role="button"], .cursor-pointer {
+  transition: box-shadow .24s ease, transform .24s ease, filter .24s ease;
+}
+button:hover, a:hover, [role="button"]:hover, .cursor-pointer:hover {
+  filter:drop-shadow(0 0 7px var(--viq-glow));
+}
+button:hover, [role="button"]:hover, .cursor-pointer:hover {
+  box-shadow:0 0 0 1px rgba(33,158,154,.16),0 0 13px var(--viq-glow),0 0 26px rgba(33,158,154,.12);
+}
+a:hover { text-shadow:0 0 9px rgba(33,158,154,.22); }
+.dark button:hover, .dark a:hover, .dark [role="button"]:hover, .dark .cursor-pointer:hover {
+  box-shadow:0 0 0 1px rgba(105,213,205,.2),0 0 15px rgba(105,213,205,.26),0 0 28px rgba(105,213,205,.12);
+}
+/* Light burst + ripple, followed by a short glow pulse */
+.viq-ripple {
+  position:absolute; border-radius:50%; pointer-events:none; z-index:20;
+  width:12px;height:12px; transform:translate(-50%,-50%) scale(0);
+  background:radial-gradient(circle,rgba(255,255,255,.96) 0%,rgba(105,213,205,.7) 25%,rgba(33,158,154,.28) 58%,transparent 72%);
+  animation:viq-ripple .72s ease-out forwards;
+}
+@keyframes viq-ripple {
+  0% { opacity:.95; transform:translate(-50%,-50%) scale(0); }
+  35% { opacity:.85; }
+  100% { opacity:0; transform:translate(-50%,-50%) scale(18); }
+}
+.viq-burst {
+  position:absolute; width:5px;height:5px;border-radius:50%;pointer-events:none;z-index:21;
+  background:#fff; box-shadow:0 0 8px #fff,0 0 16px #36b7ae;
+  animation:viq-burst .62s ease-out forwards;
+}
+@keyframes viq-burst {
+  from { opacity:1; transform:translate(0,0) scale(1); }
+  to { opacity:0; transform:translate(var(--dx),var(--dy)) scale(.1); }
+}
+.viq-glow-pulse { animation:viq-pulse .72s ease-out; }
+@keyframes viq-pulse {
+  0% { box-shadow:0 0 0 0 rgba(54,183,174,.0); }
+  35% { box-shadow:0 0 0 4px rgba(54,183,174,.25),0 0 24px rgba(54,183,174,.55); }
+  100% { box-shadow:0 0 0 0 rgba(54,183,174,0),0 0 0 rgba(54,183,174,0); }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important; }
+}
+</style>
+<link rel="icon" href="assets/visioniq-logo.webp">
+</head>
+<body class="bg-light-background text-light-on-background dark:bg-dark-background dark:text-dark-on-background font-body antialiased">
+<div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 min-h-[1024px] bg-light-sidebar text-light-on-sidebar dark:bg-dark-sidebar dark:text-dark-on-sidebar border-r border-light-border/20 dark:border-dark-border p-gutter-md justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col gap-gutter-lg">
+<a class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs" href="dashboard.html">
+<div class="w-9 h-9 rounded-md bg-accent-yellow text-on-accent-yellow flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">psychology</span></div>
+<div class="flex flex-col"><span class="font-headline text-title-lg leading-tight text-light-on-sidebar">Vision IQ</span><span class="text-body-sm text-light-on-sidebar">Study what matters</span></div>
+</a>
+<nav aria-label="Main navigation" class="flex flex-col gap-gutter-xs">
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="dashboard.html"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="text-body-md">Dashboard</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="my-learning.html"><span class="material-symbols-outlined text-[20px]">folder_open</span><span class="text-body-md">My Learning</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="discover.html"><span class="material-symbols-outlined text-[20px]">explore</span><span class="text-body-md">Discover</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="revision-planner.html"><span class="material-symbols-outlined text-[20px]">event_repeat</span><span class="text-body-md">Revision Planner</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="practice-60s-challenge.html"><span class="material-symbols-outlined text-[20px]">bolt</span><span class="text-body-md">Practice &amp; Challenges</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="ai-viva-mode.html"><span class="material-symbols-outlined text-[20px]">record_voice_over</span><span class="text-body-md">AI Viva Mode</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="audio-to-notes.html"><span class="material-symbols-outlined text-[20px]">graphic_eq</span><span class="text-body-md">Audio-to-Notes</span></a>
+<a aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-on-primary-teal/30 text-light-on-sidebar font-label" href="progress-analytics.html"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="text-label-lg">Progress &amp; Analytics</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="community.html"><span class="material-symbols-outlined text-[20px]">groups</span><span class="text-body-md">Community</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="career-preparation.html"><span class="material-symbols-outlined text-[20px]">work_outline</span><span class="text-body-md">Career Preparation</span></a>
+</nav>
+</div>
+<div class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-on-sidebar/15 dark:border-dark-border">
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="settings-help.html"><span class="material-symbols-outlined text-[20px]">help_outline</span><span class="text-body-md">Help &amp; Support</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-light-on-sidebar hover:bg-on-primary-teal/20" href="settings-help.html"><span class="material-symbols-outlined text-[20px]">settings</span><span class="text-body-md">Settings</span></a>
+<a class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm mt-gutter-xs rounded-md bg-on-primary-teal/20" href="../settings-help/SettingsHelp.html#profile">
+<div class="w-8 h-8 rounded-full bg-accent-yellow text-on-accent-yellow flex items-center justify-center font-label text-label-md shrink-0">AM</div>
+<div class="flex flex-col min-w-0"><span class="text-label-md text-light-on-sidebar truncate">Aarav Mehta</span><span class="text-body-sm text-light-on-sidebar truncate">CS &amp; GATE Aspirant</span></div>
+</a>
+</div>
+</aside>
+<div class="flex-1 flex flex-col min-w-0 pb-20 lg:pb-0">
+<header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-border dark:border-dark-border px-gutter-md lg:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+<h1 class="font-headline text-title-lg">Progress &amp; Analytics</h1>
+<div class="flex items-center gap-gutter-sm">
+<div class="inline-flex rounded-md border border-light-border dark:border-dark-border overflow-hidden">
+<button class="range-btn px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary text-label-sm cursor-pointer" onclick="setRange('7d', this)" type="button">7 days</button>
+<button class="range-btn px-gutter-sm py-gutter-xs text-label-sm cursor-pointer" onclick="setRange('30d', this)" type="button">30 days</button>
+<button class="range-btn px-gutter-sm py-gutter-xs text-label-sm cursor-pointer" onclick="setRange('90d', this)" type="button">90 days</button>
+<button class="range-btn px-gutter-sm py-gutter-xs text-label-sm cursor-pointer" onclick="setRange('all', this)" type="button">All time</button>
+</div>
+<button aria-label="Toggle theme" class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-border dark:border-dark-border cursor-pointer" onclick="toggleTheme()" type="button"><span class="material-symbols-outlined text-[20px]" id="theme-icon">dark_mode</span></button>
+</div>
+</header>
+<main class="flex-1 p-gutter-md lg:p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+<article class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-md">
+<p class="text-label-md text-light-secondary-text dark:text-dark-secondary-text">Study Time</p>
+<p class="font-headline text-headline-lg tabular-nums mt-1" id="stat-hours">15.0 hrs</p>
+</article>
+<article class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-md">
+<p class="text-label-md text-light-secondary-text dark:text-dark-secondary-text">Quiz Accuracy</p>
+<p class="font-headline text-headline-lg tabular-nums mt-1 text-light-primary dark:text-dark-primary" id="stat-acc">86%</p>
+</article>
+<article class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-md">
+<p class="text-label-md text-light-secondary-text dark:text-dark-secondary-text">Revision Completion</p>
+<p class="font-headline text-headline-lg tabular-nums mt-1">92%</p>
+</article>
+<article class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-md">
+<p class="text-label-md text-light-secondary-text dark:text-dark-secondary-text">Long-Term Retention</p>
+<p class="font-headline text-headline-lg tabular-nums mt-1">88%</p>
+</article>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+<!-- Topic Mastery Bars -->
+<section class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-md">Topic Mastery Breakdown</h2>
+<div class="space-y-3">
+<div><div class="flex justify-between text-body-md"><span>Python</span><span class="tabular-nums">91%</span></div><div class="h-2.5 rounded-full bg-light-border dark:bg-dark-border mt-1"><div class="h-full rounded-full bg-light-primary dark:bg-dark-primary" style="width:91%"></div></div></div>
+<div><div class="flex justify-between text-body-md"><span>Data Structures</span><span class="tabular-nums">82%</span></div><div class="h-2.5 rounded-full bg-light-border dark:bg-dark-border mt-1"><div class="h-full rounded-full bg-light-primary dark:bg-dark-primary" style="width:82%"></div></div></div>
+<div><div class="flex justify-between text-body-md"><span>Computer Networks</span><span class="tabular-nums">74%</span></div><div class="h-2.5 rounded-full bg-light-border dark:bg-dark-border mt-1"><div class="h-full rounded-full bg-light-primary dark:bg-dark-primary" style="width:74%"></div></div></div>
+<div><div class="flex justify-between text-body-md"><span>CIDR Subnetting (Weak)</span><span class="tabular-nums text-warning">58%</span></div><div class="h-2.5 rounded-full bg-light-border dark:bg-dark-border mt-1"><div class="h-full rounded-full bg-warning" style="width:58%"></div></div></div>
+</div>
+</section>
+<!-- Study Activity Heatmap -->
+<section class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-md">28-Day Consistency Heatmap</h2>
+<div class="grid grid-cols-7 gap-gutter-sm">
+<div class="h-8 rounded bg-light-primary/30 dark:bg-dark-primary/30"></div>
+<div class="h-8 rounded bg-light-primary/60 dark:bg-dark-primary/60"></div>
+<div class="h-8 rounded bg-light-primary dark:bg-dark-primary"></div>
+<div class="h-8 rounded bg-light-primary/80 dark:bg-dark-primary/80"></div>
+<div class="h-8 rounded bg-light-primary/40 dark:bg-dark-primary/40"></div>
+<div class="h-8 rounded bg-light-primary dark:bg-dark-primary"></div>
+<div class="h-8 rounded bg-light-primary/70 dark:bg-dark-primary/70"></div>
+<div class="h-8 rounded bg-light-primary/90 dark:bg-dark-primary/90"></div>
+<div class="h-8 rounded bg-light-primary/50 dark:bg-dark-primary/50"></div>
+<div class="h-8 rounded bg-light-primary dark:bg-dark-primary"></div>
+<div class="h-8 rounded bg-light-primary/80 dark:bg-dark-primary/80"></div>
+<div class="h-8 rounded bg-light-primary/60 dark:bg-dark-primary/60"></div>
+<div class="h-8 rounded bg-light-primary dark:bg-dark-primary"></div>
+<div class="h-8 rounded bg-accent-yellow"></div>
+</div>
+<p class="text-body-sm text-light-secondary-text dark:text-dark-secondary-text">14-day unbroken streak · Most productive window: 7:00 PM – 9:30 PM.</p>
+</section>
+</div>
+</main>
+</div>
+</div>
+<script>
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('visioniq-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+    const ranges = { '7d': ['15.0 hrs', '86%'], '30d': ['64.5 hrs', '84%'], '90d': ['188 hrs', '81%'], 'all': ['412 hrs', '80%'] };
+    function setRange(r, btn) {
+      document.querySelectorAll('.range-btn').forEach(b => b.classList.remove('bg-light-primary', 'text-light-on-primary'));
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      document.getElementById('stat-hours').textContent = ranges[r][0];
+      document.getElementById('stat-acc').textContent = ranges[r][1];
+    }
+  </script>
+
+<script id="visioniq-global-interactions">
+(function () {
+  const root = document.documentElement;
+  function applyTheme(theme) {
+    root.classList.toggle('dark', theme === 'dark');
+    try { localStorage.setItem('visioniq-theme', theme); } catch (e) {}
+    const icon = document.getElementById('theme-icon');
+    if (icon) icon.textContent = theme === 'dark' ? 'light_mode' : 'dark_mode';
+    document.querySelectorAll('[data-theme-label]').forEach(el => {
+      el.textContent = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    });
+  }
+  try {
+    const saved = localStorage.getItem('visioniq-theme');
+    if (saved === 'dark' || saved === 'light') applyTheme(saved);
+  } catch (e) {}
+  window.toggleTheme = function () {
+    applyTheme(root.classList.contains('dark') ? 'light' : 'dark');
+  };
+  document.addEventListener('DOMContentLoaded', function () {
+    applyTheme(root.classList.contains('dark') ? 'dark' : 'light');
+    // Make every page's theme control use the shared theme manager.
+    document.querySelectorAll('[onclick*="toggleTheme"]').forEach(el => {
+      el.setAttribute('aria-label', 'Toggle light and dark theme');
+      el.setAttribute('title', 'Toggle light and dark theme');
+    });
+    // Floating visual accents, placed behind the interface.
+    if (!document.querySelector('.ambient-orbs')) {
+      const ambient = document.createElement('div');
+      ambient.className = 'ambient-orbs';
+      ambient.setAttribute('aria-hidden', 'true');
+      ambient.innerHTML = '<i class="orb orb-a"></i><i class="orb orb-b"></i><i class="orb orb-c"></i><i class="orb orb-d"></i>';
+      document.body.prepend(ambient);
+    }
+  });
+  // Light burst + ripple on deliberate clicks, then pulse the clicked control.
+  document.addEventListener('click', function (event) {
+    const target = event.target.closest('button, a, [role="button"], .cursor-pointer');
+    if (!target || target.closest('dialog[open]') === null && target.closest('dialog') && !target.closest('dialog').open) return;
+    const rect = target.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const x = event.clientX ? event.clientX - rect.left : rect.width / 2;
+    const y = event.clientY ? event.clientY - rect.top : rect.height / 2;
+    const oldPosition = getComputedStyle(target).position;
+    if (oldPosition === 'static') target.style.position = 'relative';
+    target.style.overflow = 'hidden';
+    const ripple = document.createElement('span');
+    ripple.className = 'viq-ripple';
+    ripple.style.left = x + 'px'; ripple.style.top = y + 'px';
+    target.appendChild(ripple);
+    for (let i = 0; i < 9; i++) {
+      const spark = document.createElement('span');
+      const angle = (Math.PI * 2 * i) / 9;
+      const distance = 24 + Math.random() * 22;
+      spark.className = 'viq-burst';
+      spark.style.left = x + 'px'; spark.style.top = y + 'px';
+      spark.style.setProperty('--dx', Math.cos(angle) * distance + 'px');
+      spark.style.setProperty('--dy', Math.sin(angle) * distance + 'px');
+      target.appendChild(spark);
+      setTimeout(() => spark.remove(), 700);
+    }
+    target.classList.remove('viq-glow-pulse');
+    void target.offsetWidth;
+    target.classList.add('viq-glow-pulse');
+    setTimeout(() => { ripple.remove(); target.classList.remove('viq-glow-pulse'); }, 850);
+  }, true);
+})();
+</script>
+<script src="assets/visioniq-app.js" defer></script>
+</body></html>
